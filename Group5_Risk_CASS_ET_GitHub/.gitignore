@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.pyc
+research_predictions.csv
+two_grade_predictions.csv
+.DS_Store
+
+.pytest_cache/
+.env
+~$*
+*.tmp
+rerun/

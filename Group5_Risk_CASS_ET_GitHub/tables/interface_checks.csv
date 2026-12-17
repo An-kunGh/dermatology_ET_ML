@@ -1,0 +1,7 @@
+input,records,predicted,review,rejected
+Complete schema,55,42,13,0
+All features missing,55,0,0,55
+Histology missing,55,0,0,55
+Invalid grade,55,0,0,55
+Only age removed,55,44,11,0
+Age above training range,55,0,55,0

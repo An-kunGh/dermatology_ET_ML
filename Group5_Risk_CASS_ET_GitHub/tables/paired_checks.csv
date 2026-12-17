@@ -1,0 +1,43 @@
+model,reference,condition,events,prior,added,distinct,early,sd,pr,new_fp,high_added,errors,hc_errors
+Risk CASS,Screen CASS,All,175360,117594,704,45,151,524,180,0,0,34,16
+Risk CASS,Screen CASS,Clean,10960,8469,26,4,10,19,7,0,0,0,0
+Risk CASS,Screen CASS,0.05,54800,39985,168,24,35,122,46,0,0,9,5
+Risk CASS,Screen CASS,0.1,54800,37507,226,36,36,166,60,0,0,14,7
+Risk CASS,Screen CASS,0.2,54800,31633,284,45,70,217,67,0,0,11,4
+Risk CASS,Screen CASS,New seeds,21920,14769,69,22,15,53,16,0,0,7,5
+Strict CASS,Screen CASS,All,175360,117594,0,0,0,0,0,0,0,34,16
+Strict CASS,Screen CASS,Clean,10960,8469,0,0,0,0,0,0,0,0,0
+Strict CASS,Screen CASS,0.05,54800,39985,0,0,0,0,0,0,0,9,5
+Strict CASS,Screen CASS,0.1,54800,37507,0,0,0,0,0,0,0,14,7
+Strict CASS,Screen CASS,0.2,54800,31633,0,0,0,0,0,0,0,11,4
+Strict CASS,Screen CASS,New seeds,21920,14769,0,0,0,0,0,0,0,7,5
+Relaxed CASS,Screen CASS,All,175360,117594,1232,54,261,610,622,0,0,34,16
+Relaxed CASS,Screen CASS,Clean,10960,8469,51,6,13,23,28,0,0,0,0
+Relaxed CASS,Screen CASS,0.05,54800,39985,307,31,61,144,163,0,0,9,5
+Relaxed CASS,Screen CASS,0.1,54800,37507,392,42,65,192,200,0,0,14,7
+Relaxed CASS,Screen CASS,0.2,54800,31633,482,54,122,251,231,0,0,11,4
+Relaxed CASS,Screen CASS,New seeds,21920,14769,151,34,34,56,95,0,0,7,5
+No risk limit,Screen CASS,All,175360,117594,1715,54,384,821,894,0,0,34,16
+No risk limit,Screen CASS,Clean,10960,8469,80,6,20,38,42,0,0,0,0
+No risk limit,Screen CASS,0.05,54800,39985,442,33,91,204,238,0,0,9,5
+No risk limit,Screen CASS,0.1,54800,37507,544,47,99,253,291,0,0,14,7
+No risk limit,Screen CASS,0.2,54800,31633,649,54,174,326,323,0,0,11,4
+No risk limit,Screen CASS,New seeds,21920,14769,239,37,58,107,132,0,0,7,5
+No modality check,Screen CASS,All,175360,117594,2435,61,580,1143,1292,1,0,35,16
+No modality check,Screen CASS,Clean,10960,8469,112,9,22,43,69,0,0,0,0
+No modality check,Screen CASS,0.05,54800,39985,645,39,125,273,372,0,0,9,5
+No modality check,Screen CASS,0.1,54800,37507,766,51,150,353,413,0,0,14,7
+No modality check,Screen CASS,0.2,54800,31633,912,60,283,474,438,1,0,12,4
+No modality check,Screen CASS,New seeds,21920,14769,322,39,84,133,189,0,0,7,5
+Risk Adaptive BET,Screen Adaptive BET,All,175360,131181,274,40,207,153,121,0,0,462,113
+Risk Adaptive BET,Screen Adaptive BET,Clean,10960,9471,7,3,6,6,1,0,0,1,0
+Risk Adaptive BET,Screen Adaptive BET,0.05,54800,45044,67,14,47,41,26,0,0,87,18
+Risk Adaptive BET,Screen Adaptive BET,0.1,54800,42076,91,29,65,47,44,0,0,135,32
+Risk Adaptive BET,Screen Adaptive BET,0.2,54800,34590,109,38,89,59,50,0,0,239,63
+Risk Adaptive BET,Screen Adaptive BET,New seeds,21920,16363,33,15,24,23,10,0,0,65,21
+Risk Support BET,Screen Support BET,All,175360,114540,567,43,107,465,102,0,0,28,9
+Risk Support BET,Screen Support BET,Clean,10960,8185,20,4,8,17,3,0,0,0,0
+Risk Support BET,Screen Support BET,0.05,54800,38751,147,24,35,118,29,0,0,4,3
+Risk Support BET,Screen Support BET,0.1,54800,36560,189,32,29,152,37,0,0,10,5
+Risk Support BET,Screen Support BET,0.2,54800,31044,211,41,35,178,33,0,0,14,1
+Risk Support BET,Screen Support BET,New seeds,21920,14310,63,18,13,55,8,0,0,9,5

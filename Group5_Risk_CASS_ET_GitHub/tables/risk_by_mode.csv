@@ -1,0 +1,11 @@
+model,limit,diagnosis,fits,empty,closed,enabled,above_050
+Relaxed CASS,0.1,Seborrheic dermatitis,200,44,2,154,0
+Relaxed CASS,0.1,Pityriasis rosea,200,44,15,141,0
+Risk Adaptive BET,0.05,Seborrheic dermatitis,200,92,12,96,0
+Risk Adaptive BET,0.05,Pityriasis rosea,200,109,29,62,0
+Risk CASS,0.05,Seborrheic dermatitis,200,44,19,137,0
+Risk CASS,0.05,Pityriasis rosea,200,44,108,48,0
+Risk Support BET,0.05,Seborrheic dermatitis,200,45,31,124,1
+Risk Support BET,0.05,Pityriasis rosea,200,36,141,23,0
+Strict CASS,0.025,Seborrheic dermatitis,200,44,156,0,0
+Strict CASS,0.025,Pityriasis rosea,200,44,156,0,0

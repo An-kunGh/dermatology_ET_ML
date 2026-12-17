@@ -1,0 +1,7 @@
+diagnosis,fits,empty,closed,enabled,first_cut,higher_cut,worst_when_enabled
+Psoriasis,200,200,0,0,0,0,
+Seborrheic dermatitis,200,44,19,137,137,0,0.05
+Lichen planus,200,200,0,0,0,0,
+Pityriasis rosea,200,44,108,48,48,0,0.05
+Chronic dermatitis,200,200,0,0,0,0,
+Pityriasis rubra pilaris,200,200,0,0,0,0,
